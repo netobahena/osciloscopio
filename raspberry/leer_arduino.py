@@ -1,4 +1,4 @@
-# Lee los bloques que manda el Arduino Mega y muestra Vmin, Vmax y Vpp.
+# Lee los bloques que manda el Arduino Mega y muestra Vmin, Vmax y Vpp
 import serial
 import time
 
