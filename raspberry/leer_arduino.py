@@ -25,7 +25,7 @@ def leer_bloque(ser):
 def main():
     ser = serial.Serial(PUERTO, BAUDIOS, timeout=1)
     time.sleep(2)                 # el Mega se reinicia al abrir el puerto
-    ser.reset_input_buffer()      # tira lo que llegó a medias
+    ser.reset_input_buffer()      # tira lo que llegó a medias.
     print("Leyendo... (Ctrl+C para salir)")
 
     try:
