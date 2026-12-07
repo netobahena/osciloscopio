@@ -4,7 +4,7 @@ import time
 
 PUERTO = "/dev/ttyUSB0"
 BAUDIOS = 115200
-N = 400          # debe coincidir con el N del Arduino.
+N = 400          # debe coincidir con el N del Arduino
 VREF = 5.0       # el ADC del Mega mide de 0 a 5 V
 
 
